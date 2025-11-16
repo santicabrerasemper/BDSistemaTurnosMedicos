@@ -233,6 +233,7 @@ BEGIN
 END;
 GO
 
+-- Restaura estado turno
 CREATE TRIGGER tr_consultas_delete_restaura_turno
 ON consultas
 AFTER DELETE
@@ -409,7 +410,7 @@ BEGIN
 END;
 GO
 
--- Reporte parametrizado de turnos de un médico
+--Reporte parametrizado de turnos de un médico
 CREATE PROCEDURE sp_reporte_turnos_medico
   @legajo_medico CHAR(8),
   @desde DATE,
@@ -443,7 +444,7 @@ BEGIN
 END;
 GO
 
---SP Registro consulta
+--Registro consulta
 CREATE PROCEDURE sp_registrar_consulta
   @cod_turno INT,
   @observacion VARCHAR(150) = NULL
